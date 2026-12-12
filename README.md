@@ -17,7 +17,7 @@
 - [NemesIIS Scan Tool](https://github.com/peterschmidtdk/NemesIIS-Scan) - The tool to scan for NemesIIS, IIS2Bleed and OOB Dec. 2026 IIS Hotfix
 - [EWS App Identifier](https://github.com/peterschmidtdk/EWS-App-Identifier) - The tool to give you an overview of your Apps using EWS
 - [Change AD User to Entra User SOA (Entra SOA Manager toolkit)](https://github.com/peterschmidtdk/Entra-SOA-Manager-Toolkit) - Entra SOA Journey tool
-- [Exchange Mailbox & Group SOA Manager](https://github.com/peterschmidtdk/Exchange-Maibox-SOA-Manager)
+- [Exchange Mailbox & Group SOA Manager](https://github.com/peterschmidtdk/Exchange-Maibox-SOA-Manager) - Exchange SOA Journey tool
 - [Exchange Mailbox SOA Bulk Updater](https://github.com/peterschmidtdk/Exchange-Maibox-SOA-Manager/tree/main/Bulk-Update-Script)
 - [M365 Migration Scripts Toolkit](https://github.com/peterschmidtdk/M365-Migration-Scripts)
 - EXO-ReEnable-AutoReply
