@@ -18,7 +18,7 @@
 - [EWS App Identifier](https://github.com/peterschmidtdk/EWS-App-Identifier) - The tool to give you an overview of your Apps using EWS
 - [Change AD User to Entra User SOA (Entra SOA Manager toolkit)](https://github.com/peterschmidtdk/Entra-SOA-Manager-Toolkit) - Entra SOA Journey tool
 - [Exchange Mailbox & Group SOA Manager](https://github.com/peterschmidtdk/Exchange-Maibox-SOA-Manager) - Exchange SOA Journey tool
-- [Exchange Mailbox SOA Bulk Updater](https://github.com/peterschmidtdk/Exchange-Maibox-SOA-Manager/tree/main/Bulk-Update-Script)
+- [Exchange Mailbox SOA Bulk Updater](https://github.com/peterschmidtdk/Exchange-Maibox-SOA-Manager/tree/main/Bulk-Update-Script) - Exchange SOA Journey tool
 - [M365 Migration Scripts Toolkit](https://github.com/peterschmidtdk/M365-Migration-Scripts)
 - EXO-ReEnable-AutoReply
 - ADUsers-Signature-Data
