@@ -13,7 +13,7 @@
 * 📫 How to reach me at Mastodon: [@petsch](https://mastodon.cloud/@petsch) (Not very active here)
 * 📫 How to reach me at Bluesky: [@peterschmidt.me](https://bsky.app/profile/peterschmidt.me) (Not very active here)
 
-#### My latest community scripts, made available here on GitHub in 2025 and 2026:
+#### My latest community scripts, made available here on GitHub in 2026:
 - [NemesIIS Scan Tool](https://github.com/peterschmidtdk/NemesIIS-Scan) - The tool to scan for NemesIIS, IIS2Bleed and OOB Dec. 2026 IIS Hotfix
 - [EWS App Identifier](https://github.com/peterschmidtdk/EWS-App-Identifier) - The tool to give you an overview of your Apps using EWS
 - [Change AD User to Entra User SOA (Entra SOA Manager toolkit)](https://github.com/peterschmidtdk/Entra-SOA-Manager-Toolkit) - Entra SOA Journey tool
