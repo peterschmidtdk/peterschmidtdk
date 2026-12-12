@@ -14,7 +14,7 @@
 * 📫 How to reach me at Bluesky: [@peterschmidt.me](https://bsky.app/profile/peterschmidt.me) (Not very active here)
 
 #### My latest community scripts, made available here on GitHub in 2025 and 2026:
-- [NemesIIS Scan Tool](https://github.com/peterschmidtdk/NemesIIS-Scan)
+- [NemesIIS Scan Tool](https://github.com/peterschmidtdk/NemesIIS-Scan) - The tool to scan for NemesIIS, IIS2Bleed and OOB Dec. 2026 IIS Hotfix
 - [EWS App Identifier](https://github.com/peterschmidtdk/EWS-App-Identifier)
 - [Change AD User to Entra User SOA (Entra SOA Manager toolkit)](https://github.com/peterschmidtdk/Entra-SOA-Manager-Toolkit)
 - [Exchange Mailbox & Group SOA Manager](https://github.com/peterschmidtdk/Exchange-Maibox-SOA-Manager)
